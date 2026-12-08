@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="description" content="AI team brain is simply a hype version for the knowledge base for agents.">
+  <title>A missing piece to AI team brain · Oleg Suvorov</title>
+  <meta property="og:title" content="A missing piece to AI team brain">
+  <meta property="og:description" content="AI team brain is simply a hype version for the knowledge base for agents.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://suvorav.com/articles/a-missing-piece-to-ai-team-brain-4883f808.html">
+  <link rel="canonical" href="https://suvorav.com/articles/a-missing-piece-to-ai-team-brain-4883f808.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=mirality-accent-6">
+  <style>
+    .theme-switcher { display: inline-flex; align-items: center; background: var(--muted); border: 1px solid var(--border); border-radius: var(--radius); padding: 3px; gap: 2px; position: relative; }
+    .theme-indicator { position: absolute; width: 26px; height: 26px; border-radius: calc(var(--radius) - 2px); background: var(--background); border: 1px solid var(--border); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15); transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1); pointer-events: none; left: 3px; }
+    .theme-btn { background: none; border: none; cursor: pointer; padding: 0; width: 26px; height: 26px; border-radius: calc(var(--radius) - 2px); color: var(--muted-fg); display: flex; align-items: center; justify-content: center; position: relative; z-index: 1; }
+    .theme-btn svg { width: 13px; height: 13px; display: block; }
+    .theme-btn:hover, .theme-btn.active { color: var(--foreground); }
+    .case-header { padding: 56px 0 8px; }
+    .back-link { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500; color: var(--muted-fg); text-decoration: none; margin-bottom: 32px; }
+    .back-link:hover { color: var(--foreground); }
+    .back-link svg { width: 14px; height: 14px; }
+    .case-title { font-size: 42px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.05; margin-bottom: 20px; }
+    .case-summary { font-size: 16px; line-height: 1.75; }
+    .article-image { margin: 24px 0; }
+    .article-image img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 8px; }
+    .case-body { padding: 0 0 80px; }
+    .case-section { padding: 16px 0; }
+    .section-label { font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted-fg); margin-bottom: 20px; }
+    .case-section p { font-size: 16px; line-height: 1.75; margin-bottom: 16px; }
+    .case-section p:last-child { margin-bottom: 0; }
+    @media (max-width: 640px) { .case-title { font-size: 32px; } }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container">
+      <a href="/" class="nav-brand">
+        <span class="nav-name-row"><span class="nav-name">Oleg Suvorov</span></span>
+        <span class="nav-sub">Growth Product Manager</span>
+      </a>
+      <button class="nav-burger" aria-label="Toggle menu" aria-expanded="false">
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7" /><line x1="4" y1="12" x2="20" y2="12" /><line x1="4" y1="17" x2="20" y2="17" /></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18" /><line x1="18" y1="6" x2="6" y2="18" /></svg>
+      </button>
+      <ul class="nav-links">
+        <li class="nav-recruiters"><a href="/for-recruiters/">For recruiters<span class="status-dot"><span class="status-tooltip">Open to Job Opportunities</span></span></a></li>
+        <li><a href="/articles/">For readers</a></li>
+        <li class="nav-contact">
+          <button class="nav-contact-trigger" aria-expanded="false" aria-haspopup="true">Contacts
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9" /></svg>
+          </button>
+          <div class="nav-contact-menu">
+            <button class="copy-email" data-email="olegsuvorav@gmail.com" aria-label="Copy email address"><span class="copy-email-label">Copy olegsuvorav@gmail.com</span></button>
+            <a href="https://linkedin.com/in/ohsuvorav" target="_blank" rel="noopener">Open LinkedIn profile</a>
+          </div>
+        </li>
+        <li><a href="https://calendar.notion.so/meet/ohsuvorav/product-growth" class="nav-cta" target="_blank" rel="noopener">Book a call</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main>
+    <div class="case-header">
+      <div class="container">
+        <a href="/articles/" class="back-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12" /><polyline points="12 19 5 12 12 5" /></svg>
+          Articles
+        </a>
+        <h1 class="case-title">A missing piece to AI team brain</h1>
+        <p class="section-label">December 8, 2026</p>
+        <div class="section-label">TL;DR</div>
+        <p class="case-summary">AI team brain is simply a hype version for the knowledge base for agents.</p>
+
+      </div>
+    </div>
+    <div class="case-body">
+      <div class="container">
+        <div class="case-section">
+          <p>Think about it. We've been doing it for years in Confluence, Notion, even Google Docs for f* sake. SOPs, Insights curated and shared with colleagues.</p>
+          <p>Now all the same is done by teammates' agents.</p>
+          <p>But the problem is their agents operate in single-player mode: no shared context layer, no compounding work – everyone creates its own version, no feedback loop from colleagues, not even mentioning evals..</p>
+          <p>At best people create skills and share them. Good. But prompt is only 1 out of 3 levers. To personalize the agent's output you need to leverage all 3: context, golden dataset, evals.</p>
+          <p>You can even use built-in provider's 'projects', but it doesn't self-compound. E.g. Karpathy shared the idea (llm-wiki) how LLM can do it for you.</p>
+          <p>But the best model to look at is intercom and its fin.ai, IMHO. AI support chat data flow:<br>
+1. Customer sends message to AI chat<br>
+2. AI chat looks up help center's articles (RAG)<br>
+3.a If it has context, it replies itself<br>
+3.b If it has no context, it escalates to human support agent, they resolve it. Then Intercom runs a job to convert this unresolved query by AI  and update your docs - self-improving loop.</p>
+          <p>Now let's compare it with company operations. The same loop:<br>
+- hypothesis<br>
+- action<br>
+- analysis<br>
+- repeat</p>
+          <p>So do your outputs have compounding results?</p>
+          <p>Ok, here's how I do for the 4th time this year in each team.</p>
+          <p>I start by structure:<br>
+- raw = input<br>
+- wiki = output<br>
+- system = loop</p>
+          <p>First layer 'raw' – any unprocessed input. Raw data, calls, messages, temporary WIP artifacts.</p>
+          <p>Once you process it, it becomes insights, principles and they go to 'wiki'.</p>
+          <p>The analogy with Notion/Confluence would be: when you work alone you create 'draft' or 'private' page at first = raw. Once you're ready to share = wiki.</p>
+          <p>System (or you can call it harness to sound smarter) – this is our layer to make system work: evals, cron jobs to check if wiki is stale, self-compound context. I DO think it's one feature away for Claude, Codex and Grok to ship. But it's been a year, and still missing.</p>
+          <p>Ok ok ok. Are you already lost?</p>
+          <figure class="article-image"><img src="https://y.getyarn.io/5f02665a-d7f7-4640-bcf7-329701e313c3_text.gif" alt="" loading="lazy" decoding="async"></figure>
+          <p>I open-sourced it for your inspiration https://alma.suvorav.com/, I haven't added ALL tricks yet.</p>
+          <p>Below is step-by-step instruction:</p>
+          <p>Part 1 - Curated self-updated context for agents.</p>
+          <p>1. Create structure raw/wiki/system to separate concerns. Git init.<br>
+2. Create cron job to convert all your chat sessions by the end of the day into wiki<br>
+– it picks all chats<br>
+- it groups into axis (frustration, repeatable workflow, candidate for automation - you name it)<br>
+- it creates pull request, you approve or it self-commits (read llm-wiki by Karpathy) to update your wiki or build mini-apps (I'll get there)<br>
+3. Hooray you have a self-learning loop now. But it'll create bunch of AI slop. We need quality checks. This is where system comes in place:<br>
+- date your insights in wiki to check if it's stale<br>
+- build a logic to find duplicates. here's 1 catch.<br>
+4. Search is weak, because the provider defaults it to file-based. E.g. I use LanceDB to build wiki's index for semantic search.<br>
+- to make it crazier: expose it as MCP<br>
+- and enable as a pre-hook so it fires before each LLM's message - *kaboom* you just got a scrappy RAG over your smallest Knowledge base (wiki).<br>
+5. Once semantic search is done, finding duplicates is easier because synonyms can get flagged as well.</p>
+          <p>Other tips<br>
+- keep /raw in .gitignore so it stays private<br>
+- create cron to reduct PII data from commits. if it's needed, store it in .private (aka .env and add to .gitignore), but not in wiki – shareable piece.</p>
+          <p>Part 2 - Build on top of this context.</p>
+          <p>But that's not all. Shareable context with agents is good. I get it. But I love to build on top of this context.</p>
+          <p>E.g. once you have clear SOPs you can enforce it as skills on-demand. Then you replace it with autonomous agents, and then you deploy your agent so it's used by everyone in the team.</p>
+          <p>What I built:<br>
+- Linear custom app for bug's troubleshooting before 'Loops' existed<br>
+- Jira custom app for administration<br>
+- Capacity planner app to showcase downstream impact of deprioritization and automate its coordination.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="container">
+      <span class="footer-name">Oleg Suvorov · 2026</span>
+      <div class="footer-links">
+        <a href="https://linkedin.com/in/ohsuvorav">LinkedIn</a>
+        <a href="mailto:olegsuvorav@gmail.com">Email</a>
+        <div class="theme-switcher">
+          <span class="theme-indicator" id="themeIndicator"></span>
+          <button class="theme-btn" data-mode="system" aria-label="System theme">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" /><line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" /></svg>
+          </button>
+          <button class="theme-btn" data-mode="light" aria-label="Light theme">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5" /><line x1="12" y1="1" x2="12" y2="3" /><line x1="12" y1="21" x2="12" y2="23" /><line x1="4.22" y1="4.22" x2="5.64" y2="5.64" /><line x1="18.36" y1="18.36" x2="19.78" y2="19.78" /><line x1="1" y1="12" x2="3" y2="12" /><line x1="21" y1="12" x2="23" y2="12" /><line x1="4.22" y1="19.78" x2="5.64" y2="18.36" /><line x1="18.36" y1="5.64" x2="19.78" y2="4.22" /></svg>
+          </button>
+          <button class="theme-btn" data-mode="dark" aria-label="Dark theme">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="/site.js"></script>
+</body>
+</html>
