@@ -11,9 +11,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css?v=remove-cv-gate">
   <script>
-    // The only copy of the blob URL. Fill this in after the upload.
-    const BLOB_RESUME_URL = "https://oxzayqozal3k8gce.public.blob.vercel-storage.com/resume.pdf";
-    document.write('<meta http-equiv="refresh" content="0; url=' + BLOB_RESUME_URL + '">');
     const themeMode = localStorage.getItem("themeMode") || "system";
     const prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
     document.documentElement.setAttribute(
@@ -36,12 +33,11 @@
 <body>
   <main>
     <div class="container resume-fallback">
-      <a id="resume-open">Open resume (PDF)</a>
+      <a id="resume-open" href="https://oxzayqozal3k8gce.public.blob.vercel-storage.com/resume.pdf">Open resume (PDF)</a>
     </div>
   </main>
   <script>
-    document.getElementById("resume-open").href = BLOB_RESUME_URL;
-    location.replace(BLOB_RESUME_URL);
+    location.replace(document.getElementById("resume-open").href);
   </script>
 </body>
 
